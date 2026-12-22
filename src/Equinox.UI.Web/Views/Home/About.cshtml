@@ -1,0 +1,49 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    Aplicação de exemplo em ASP.NET (.NET 9) que demonstra uma arquitetura limpa com DDD, CQRS e Event Sourcing,
+    usando o cadastro de clientes como caso de uso.
+</p>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <h2>Gestão de clientes</h2>
+        <ul>
+            <li>Listar e consultar detalhes dos clientes (acesso público).</li>
+            <li>Cadastrar, editar e remover clientes (requer login e permissão).</li>
+            <li>Validação das regras de negócio com FluentValidation.</li>
+        </ul>
+    </div>
+    <div class="col-md-6 mb-4">
+        <h2>Histórico de alterações</h2>
+        <ul>
+            <li>Event Sourcing: cada mudança em um cliente gera um evento armazenado.</li>
+            <li>O histórico completo de um cliente pode ser consultado a qualquer momento.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <h2>Autenticação e autorização</h2>
+        <ul>
+            <li>Registro e login com ASP.NET Identity.</li>
+            <li>Permissões por claim: <em>Customers/Write</em> para criar e editar, <em>Customers/Remove</em> para excluir.</li>
+        </ul>
+    </div>
+    <div class="col-md-6 mb-4">
+        <h2>Arquitetura e API</h2>
+        <ul>
+            <li>DDD, CQRS e MediatR para separar comandos, consultas e eventos.</li>
+            <li>EF Core para persistência e AutoMapper para mapeamentos.</li>
+            <li>WebAPI com documentação Swagger UI.</li>
+        </ul>
+    </div>
+</div>
+
+<p>
+    <a class="btn btn-primary" asp-controller="Customer" asp-action="Index">Ver clientes</a>
+</p>
