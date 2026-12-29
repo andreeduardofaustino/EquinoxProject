@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet test *)",
+      "Bash(dotnet restore *)",
+      "Bash(dotnet clean *)",
+      "Bash(dotnet run *)",
+      "Bash(dotnet --version)",
+      "PowerShell(dotnet build *)",
+      "PowerShell(dotnet test *)",
+      "PowerShell(dotnet restore *)",
+      "PowerShell(dotnet clean *)",
+      "PowerShell(dotnet run *)",
+      "PowerShell(dotnet --version)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git -C * push *)",
+      "PowerShell(git push *)",
+      "PowerShell(git -C * push *)"
+    ],
+    "deny": [
+      "Read(**/appsettings*.json)",
+      "Read(**/AppSettings*.json)"
+    ]
+  }
+}
